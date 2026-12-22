@@ -104,3 +104,10 @@ Add more automated tests for request validation and additional assignment edge c
 Time spent: 4:30 hrs.
 
 AI assistance: AI assistance was not used during development.
+
+Screenshots:
+- After Assignment
+<img width="1531" height="686" alt="image" src="https://github.com/user-attachments/assets/c7cce804-03d2-44d0-84d8-c24c39ca909d" />
+
+- Before Assignment
+<img width="1531" height="682" alt="image" src="https://github.com/user-attachments/assets/fefbfbb2-96b9-4bb8-81dc-43419a5ba638" />
