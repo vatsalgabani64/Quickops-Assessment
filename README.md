@@ -12,43 +12,44 @@
 ## Getting Started
 
 ### 1. Clone the repository
-
+```
 git clone <repository-url>
 cd <project-folder>
-
+```
 ### 2. Install dependencies
-
+```
 npm install
-
-### 3. Configure the database
+```
+### 3.  Configure the database and environment variables
 
 Create a PostgreSQL database named QuickopsDB.
 
-Add your database connection string to .env:
-
+Add the following variables to your .env file:
+```
 DATABASE_URL="postgresql://USER:PASSWORD@localhost:5432/QuickopsDB"
-
+NEXT_PUBLIC_API_BASE_URL=http://localhost:3000/api/
+```
 ### 4. Run database migrations
-
+```
 npx prisma generate
 npx prisma migrate dev
-
+```
 ### 5. Start the application
-
+```
 npm run dev
-
+```
 Open http://localhost:3000
 
 ## Running Tests
-
+```
 npm run test:run
-
+```
 ## API Routes
 
-GET  /api/agents          - Get all agents
-GET  /api/requests        - Get all requests, including assignment details
-POST /api/requests        - Create a new request
-POST /api/requests/assign - Run the assignment operation
+- GET  /api/agents          - Get all agents
+- GET  /api/requests        - Get all requests, including assignment details
+- POST /api/requests        - Create a new request
+- POST /api/requests/assign - Run the assignment operation
 
 ## Design Notes
 
